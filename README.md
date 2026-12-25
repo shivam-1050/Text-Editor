@@ -37,7 +37,10 @@ To improve practical JavaScript knowledge by working with DOM manipulation, func
 
 ### 👨‍💻 Developer
 
+### Live Demo
 
+[click here to live view text editor](
+text-editors.netlify.app)
 text-editors.netlify.app
 
 **Shivam Yadav**
