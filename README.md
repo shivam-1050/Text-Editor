@@ -36,12 +36,10 @@ To improve practical JavaScript knowledge by working with DOM manipulation, func
 4. 🔄 Use the Clear button to reset everything.
 
 ### 👨‍💻 Developer
+### 🔗 Project Links
 
-### Live Demo
-
-[click here to live view text editor](
+- 🌐 [Live Demo](
 text-editors.netlify.app)
-text-editors.netlify.app
 
 **Shivam Yadav**
 
